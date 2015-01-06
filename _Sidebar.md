@@ -1,4 +1,4 @@
-- [[Home|Home]] Nothing much to see
+- [[Home|Home]]
 - [[Quick Start|Quick-Start]]
   - [[Prerequisites|Prerequisites]]
   - [[Download and Install|Install]]
