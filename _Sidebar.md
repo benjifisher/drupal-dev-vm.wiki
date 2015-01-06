@@ -1,5 +1,5 @@
 - [[Home|Home]] Nothing much to see
-- [[Quick Start|Quickstart]]
+- [[Quick Start|Quick-Start]]
   - [[Prerequisites|Prerequisites]]
   - [[Download and Install|Install]]
   - [[Debugging Session|Debug]]
